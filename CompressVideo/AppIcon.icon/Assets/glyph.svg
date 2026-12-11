@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <path d="M420.80 322.00 H603.20 A98.80 98.80 0 0 1 702.00 420.80 V603.20 A98.80 98.80 0 0 1 603.20 702.00 H420.80 A98.80 98.80 0 0 1 322.00 603.20 V420.80 A98.80 98.80 0 0 1 420.80 322.00 Z M464.12 445.50 Q464.12 432.20 475.75 438.66 L596.13 505.54 Q607.76 512.00 596.13 518.46 L475.75 585.34 Q464.12 591.80 464.12 578.50 Z" fill="#FFFFFF" fill-rule="evenodd"/>
+  <path d="M174.00 174.00 L292.00 292.00 M218.84 292.00 L292.00 292.00 L292.00 218.84" fill="none" stroke="#FFFFFF" stroke-width="48.00" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M850.00 174.00 L732.00 292.00 M805.16 292.00 L732.00 292.00 L732.00 218.84" fill="none" stroke="#FFFFFF" stroke-width="48.00" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.00 850.00 L292.00 732.00 M218.84 732.00 L292.00 732.00 L292.00 805.16" fill="none" stroke="#FFFFFF" stroke-width="48.00" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M850.00 850.00 L732.00 732.00 M805.16 732.00 L732.00 732.00 L732.00 805.16" fill="none" stroke="#FFFFFF" stroke-width="48.00" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

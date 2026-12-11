@@ -3,230 +3,213 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		0D1513762A4CD89700035076 /* LightCompressor in Frameworks */ = {isa = PBXBuildFile; productRef = 0D1513752A4CD89700035076 /* LightCompressor */; };
-		0D1513782A4CD9C500035076 /* VideoHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D1513772A4CD9C500035076 /* VideoHelper.swift */; };
-		0D4988CA2A5877D10009E24B /* ImagesHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4988C92A5877D10009E24B /* ImagesHelper.swift */; };
-		0D4988CE2A587DD90009E24B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4988CD2A587DD90009E24B /* HomeView.swift */; };
-		0D4988D12A587E0B0009E24B /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D4988D02A587E0B0009E24B /* LoadingView.swift */; };
-		0D8BE96B2A4B4467004ED21F /* CompressVideoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8BE96A2A4B4467004ED21F /* CompressVideoApp.swift */; };
-		0D8BE96D2A4B4467004ED21F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8BE96C2A4B4467004ED21F /* ContentView.swift */; };
-		0D8BE96F2A4B4468004ED21F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0D8BE96E2A4B4468004ED21F /* Assets.xcassets */; };
-		0D8BE9722A4B4468004ED21F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0D8BE9712A4B4468004ED21F /* Preview Assets.xcassets */; };
-		0D8EAA792A4D37E000B4B7E1 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 0D8EAA782A4D37E000B4B7E1 /* Localizable.xcstrings */; };
-		0D8EAA7C2A4D479A00B4B7E1 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 0D8EAA7A2A4D479A00B4B7E1 /* .gitignore */; };
-		0D8EAA7D2A4D479A00B4B7E1 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 0D8EAA7B2A4D479A00B4B7E1 /* README.md */; };
-		0D8EAA7F2A4D4A0500B4B7E1 /* VideoPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8EAA7E2A4D4A0500B4B7E1 /* VideoPicker.swift */; };
-/* End PBXBuildFile section */
+/* Begin PBXContainerItemProxy section */
+		1A0000000000000000000029 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1A0000000000000000000010;
+			remoteInfo = CompressVideo;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0D1513772A4CD9C500035076 /* VideoHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoHelper.swift; sourceTree = "<group>"; };
-		0D4988C92A5877D10009E24B /* ImagesHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagesHelper.swift; sourceTree = "<group>"; };
-		0D4988CD2A587DD90009E24B /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
-		0D4988D02A587E0B0009E24B /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
-		0D8BE9672A4B4467004ED21F /* CompressVideo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CompressVideo.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		0D8BE96A2A4B4467004ED21F /* CompressVideoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompressVideoApp.swift; sourceTree = "<group>"; };
-		0D8BE96C2A4B4467004ED21F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		0D8BE96E2A4B4468004ED21F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		0D8BE9712A4B4468004ED21F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		0D8EAA782A4D37E000B4B7E1 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
-		0D8EAA7A2A4D479A00B4B7E1 /* .gitignore */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
-		0D8EAA7B2A4D479A00B4B7E1 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		0D8EAA7E2A4D4A0500B4B7E1 /* VideoPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPicker.swift; sourceTree = "<group>"; };
+		1A0000000000000000000011 /* Compacto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Compacto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A0000000000000000000021 /* CompressVideoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CompressVideoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1A0000000000000000000012 /* CompressVideo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CompressVideo;
+			sourceTree = "<group>";
+		};
+		1A0000000000000000000022 /* CompressVideoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CompressVideoTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
-		0D8BE9642A4B4467004ED21F /* Frameworks */ = {
+		1A0000000000000000000014 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0D1513762A4CD89700035076 /* LightCompressor in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A0000000000000000000024 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0D4988C72A58777D0009E24B /* Video */ = {
+		1A0000000000000000000005 = {
 			isa = PBXGroup;
 			children = (
-				0D1513772A4CD9C500035076 /* VideoHelper.swift */,
-				0D8EAA7E2A4D4A0500B4B7E1 /* VideoPicker.swift */,
-			);
-			path = Video;
-			sourceTree = "<group>";
-		};
-		0D4988C82A5877BE0009E24B /* Images */ = {
-			isa = PBXGroup;
-			children = (
-				0D4988C92A5877D10009E24B /* ImagesHelper.swift */,
-			);
-			path = Images;
-			sourceTree = "<group>";
-		};
-		0D4988CB2A587DC60009E24B /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				0D4988CF2A587E000009E24B /* Atoms */,
-				0D4988CC2A587DCE0009E24B /* Pages */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		0D4988CC2A587DCE0009E24B /* Pages */ = {
-			isa = PBXGroup;
-			children = (
-				0D4988CD2A587DD90009E24B /* HomeView.swift */,
-			);
-			path = Pages;
-			sourceTree = "<group>";
-		};
-		0D4988CF2A587E000009E24B /* Atoms */ = {
-			isa = PBXGroup;
-			children = (
-				0D4988D02A587E0B0009E24B /* LoadingView.swift */,
-			);
-			path = Atoms;
-			sourceTree = "<group>";
-		};
-		0D8BE95E2A4B4467004ED21F = {
-			isa = PBXGroup;
-			children = (
-				0D8BE9692A4B4467004ED21F /* CompressVideo */,
-				0D8EAA7A2A4D479A00B4B7E1 /* .gitignore */,
-				0D8EAA7B2A4D479A00B4B7E1 /* README.md */,
-				0D8BE9682A4B4467004ED21F /* Products */,
+				1A0000000000000000000012 /* CompressVideo */,
+				1A0000000000000000000022 /* CompressVideoTests */,
+				1A0000000000000000000006 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		0D8BE9682A4B4467004ED21F /* Products */ = {
+		1A0000000000000000000006 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				0D8BE9672A4B4467004ED21F /* CompressVideo.app */,
+				1A0000000000000000000011 /* Compacto.app */,
+				1A0000000000000000000021 /* CompressVideoTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		0D8BE9692A4B4467004ED21F /* CompressVideo */ = {
-			isa = PBXGroup;
-			children = (
-				0D4988CB2A587DC60009E24B /* Views */,
-				0D4988C82A5877BE0009E24B /* Images */,
-				0D4988C72A58777D0009E24B /* Video */,
-				0D8BE96A2A4B4467004ED21F /* CompressVideoApp.swift */,
-				0D8BE96C2A4B4467004ED21F /* ContentView.swift */,
-				0D8EAA782A4D37E000B4B7E1 /* Localizable.xcstrings */,
-				0D8BE96E2A4B4468004ED21F /* Assets.xcassets */,
-				0D8BE9702A4B4468004ED21F /* Preview Content */,
-			);
-			path = CompressVideo;
-			sourceTree = "<group>";
-		};
-		0D8BE9702A4B4468004ED21F /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				0D8BE9712A4B4468004ED21F /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0D8BE9662A4B4467004ED21F /* CompressVideo */ = {
+		1A0000000000000000000010 /* CompressVideo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0D8BE9752A4B4468004ED21F /* Build configuration list for PBXNativeTarget "CompressVideo" */;
+			buildConfigurationList = 1A0000000000000000000016 /* Build configuration list for PBXNativeTarget "CompressVideo" */;
 			buildPhases = (
-				0D8BE9632A4B4467004ED21F /* Sources */,
-				0D8BE9642A4B4467004ED21F /* Frameworks */,
-				0D8BE9652A4B4467004ED21F /* Resources */,
+				1A0000000000000000000013 /* Sources */,
+				1A0000000000000000000014 /* Frameworks */,
+				1A0000000000000000000015 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				1A0000000000000000000012 /* CompressVideo */,
+			);
 			name = CompressVideo;
 			packageProductDependencies = (
-				0D1513752A4CD89700035076 /* LightCompressor */,
 			);
 			productName = CompressVideo;
-			productReference = 0D8BE9672A4B4467004ED21F /* CompressVideo.app */;
+			productReference = 1A0000000000000000000011 /* Compacto.app */;
 			productType = "com.apple.product-type.application";
+		};
+		1A0000000000000000000020 /* CompressVideoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A0000000000000000000026 /* Build configuration list for PBXNativeTarget "CompressVideoTests" */;
+			buildPhases = (
+				1A0000000000000000000023 /* Sources */,
+				1A0000000000000000000024 /* Frameworks */,
+				1A0000000000000000000025 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1A000000000000000000002A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1A0000000000000000000022 /* CompressVideoTests */,
+			);
+			name = CompressVideoTests;
+			packageProductDependencies = (
+			);
+			productName = CompressVideoTests;
+			productReference = 1A0000000000000000000021 /* CompressVideoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		0D8BE95F2A4B4467004ED21F /* Project object */ = {
+		1A0000000000000000000001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1500;
-				LastUpgradeCheck = 1500;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
-					0D8BE9662A4B4467004ED21F = {
+					1A0000000000000000000010 = {
 						CreatedOnToolsVersion = 15.0;
+					};
+					1A0000000000000000000020 = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = 1A0000000000000000000010;
 					};
 				};
 			};
-			buildConfigurationList = 0D8BE9622A4B4467004ED21F /* Build configuration list for PBXProject "CompressVideo" */;
-			compatibilityVersion = "Xcode 14.0";
+			buildConfigurationList = 1A0000000000000000000002 /* Build configuration list for PBXProject "CompressVideo" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
-				"es-419",
+				es,
+				fr,
+				de,
+				it,
+				"pt-BR",
+				ja,
+				ko,
+				"zh-Hans",
+				ru,
 			);
-			mainGroup = 0D8BE95E2A4B4467004ED21F;
-			packageReferences = (
-				0D1513742A4CD89700035076 /* XCRemoteSwiftPackageReference "LightCompressor_iOS" */,
-			);
-			productRefGroup = 0D8BE9682A4B4467004ED21F /* Products */;
+			mainGroup = 1A0000000000000000000005;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1A0000000000000000000006 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0D8BE9662A4B4467004ED21F /* CompressVideo */,
+				1A0000000000000000000010 /* CompressVideo */,
+				1A0000000000000000000020 /* CompressVideoTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		0D8BE9652A4B4467004ED21F /* Resources */ = {
+		1A0000000000000000000015 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0D8EAA7C2A4D479A00B4B7E1 /* .gitignore in Resources */,
-				0D8BE9722A4B4468004ED21F /* Preview Assets.xcassets in Resources */,
-				0D8EAA7D2A4D479A00B4B7E1 /* README.md in Resources */,
-				0D8BE96F2A4B4468004ED21F /* Assets.xcassets in Resources */,
-				0D8EAA792A4D37E000B4B7E1 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A0000000000000000000025 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		0D8BE9632A4B4467004ED21F /* Sources */ = {
+		1A0000000000000000000013 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0D1513782A4CD9C500035076 /* VideoHelper.swift in Sources */,
-				0D8EAA7F2A4D4A0500B4B7E1 /* VideoPicker.swift in Sources */,
-				0D8BE96D2A4B4467004ED21F /* ContentView.swift in Sources */,
-				0D4988CE2A587DD90009E24B /* HomeView.swift in Sources */,
-				0D8BE96B2A4B4467004ED21F /* CompressVideoApp.swift in Sources */,
-				0D4988D12A587E0B0009E24B /* LoadingView.swift in Sources */,
-				0D4988CA2A5877D10009E24B /* ImagesHelper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1A0000000000000000000023 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		1A000000000000000000002A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1A0000000000000000000010 /* CompressVideo */;
+			targetProxy = 1A0000000000000000000029 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
-		0D8BE9732A4B4468004ED21F /* Debug */ = {
+		1A0000000000000000000003 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -261,6 +244,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8Z29G67Z5G;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -278,18 +262,16 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		0D8BE9742A4B4468004ED21F /* Release */ = {
+		1A0000000000000000000004 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -324,6 +306,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8Z29G67Z5G;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -335,123 +318,198 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
-				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		0D8BE9762A4B4468004ED21F /* Debug */ = {
+		1A0000000000000000000017 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=xros*]" = AppIconVision;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=xrsimulator*]" = AppIconVision;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Config/CompressVideo-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"CompressVideo/Preview Content\"";
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 8Z29G67Z5G;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Permiso para guardar videos en la biblioteca de fotos";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Permiso para guardar videos en la biblioteca de fotos";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Compacto;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© Faacil";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Compacto saves your compressed videos to your photo library.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.fbill.CompressVideo;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.faacil.CompressVideo;
+				PRODUCT_MODULE_NAME = Compacto;
+				PRODUCT_NAME = Compacto;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Debug;
 		};
-		0D8BE9772A4B4468004ED21F /* Release */ = {
+		1A0000000000000000000018 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=xros*]" = AppIconVision;
+				"ASSETCATALOG_COMPILER_APPICON_NAME[sdk=xrsimulator*]" = AppIconVision;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "";
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Config/CompressVideo-macOS.entitlements";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"CompressVideo/Preview Content\"";
+				CURRENT_PROJECT_VERSION = 3;
 				DEVELOPMENT_TEAM = 8Z29G67Z5G;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
-				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Permiso para guardar videos en la biblioteca de fotos";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Permiso para guardar videos en la biblioteca de fotos";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Compacto;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© Faacil";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Compacto saves your compressed videos to your photo library.";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = co.fbill.CompressVideo;
-				PRODUCT_NAME = "$(TARGET_NAME)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.faacil.CompressVideo;
+				PRODUCT_MODULE_NAME = Compacto;
+				PRODUCT_NAME = Compacto;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Release;
+		};
+		1A0000000000000000000027 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 8Z29G67Z5G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.faacil.CompressVideoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				"TEST_HOST[sdk=iphoneos*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				"TEST_HOST[sdk=iphonesimulator*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Contents/MacOS/Compacto";
+				"TEST_HOST[sdk=xros*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				"TEST_HOST[sdk=xrsimulator*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				XROS_DEPLOYMENT_TARGET = 2.0;
+			};
+			name = Debug;
+		};
+		1A0000000000000000000028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 8Z29G67Z5G;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.faacil.CompressVideoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				"TEST_HOST[sdk=iphoneos*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				"TEST_HOST[sdk=iphonesimulator*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				"TEST_HOST[sdk=macosx*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Contents/MacOS/Compacto";
+				"TEST_HOST[sdk=xros*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				"TEST_HOST[sdk=xrsimulator*]" = "$(BUILT_PRODUCTS_DIR)/Compacto.app/Compacto";
+				XROS_DEPLOYMENT_TARGET = 2.0;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		0D8BE9622A4B4467004ED21F /* Build configuration list for PBXProject "CompressVideo" */ = {
+		1A0000000000000000000002 /* Build configuration list for PBXProject "CompressVideo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				0D8BE9732A4B4468004ED21F /* Debug */,
-				0D8BE9742A4B4468004ED21F /* Release */,
+				1A0000000000000000000003 /* Debug */,
+				1A0000000000000000000004 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0D8BE9752A4B4468004ED21F /* Build configuration list for PBXNativeTarget "CompressVideo" */ = {
+		1A0000000000000000000016 /* Build configuration list for PBXNativeTarget "CompressVideo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				0D8BE9762A4B4468004ED21F /* Debug */,
-				0D8BE9772A4B4468004ED21F /* Release */,
+				1A0000000000000000000017 /* Debug */,
+				1A0000000000000000000018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A0000000000000000000026 /* Build configuration list for PBXNativeTarget "CompressVideoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A0000000000000000000027 /* Debug */,
+				1A0000000000000000000028 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		0D1513742A4CD89700035076 /* XCRemoteSwiftPackageReference "LightCompressor_iOS" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/AbedElazizShe/LightCompressor_iOS";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.0;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		0D1513752A4CD89700035076 /* LightCompressor */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 0D1513742A4CD89700035076 /* XCRemoteSwiftPackageReference "LightCompressor_iOS" */;
-			productName = LightCompressor;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
-	rootObject = 0D8BE95F2A4B4467004ED21F /* Project object */;
+	rootObject = 1A0000000000000000000001 /* Project object */;
 }

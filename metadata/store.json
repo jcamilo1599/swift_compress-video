@@ -1,0 +1,127 @@
+{
+  "copyright": "© Faacil",
+  "primaryLocale": "en-US",
+  "locales": {
+    "en-US": {
+      "name": "Compacto: Video Compressor",
+      "subtitle": "Shrink videos, keep quality",
+      "keywords": "compress,compressor,reduce,shrink,resize,smaller,size,mp4,hevc,h264,storage,space,file,4k,1080p,mb",
+      "promotionalText": "Shrink big videos in seconds. Pick a compression level, see the estimated size and compare the quality before you start. Private and gentle on your device.",
+      "whatsNew": "First release of Compacto.",
+      "description": "Compacto shrinks your videos in seconds so they're easy to share, send and store — and shows you how they'll look before you start.\n\nCHOOSE HOW MUCH TO COMPRESS\n• Four levels: Light, Balanced, Strong and Maximum\n• Every level shows its estimated file size right away\n• Advanced options: resolution (4K to 480p), frame rate, format (HEVC or H.264) and audio\n\nSEE THE RESULT BEFORE YOU COMPRESS\n• Live estimate of the final size and the space you'll save\n• Quality preview: Compacto encodes a real sample of your video so you can compare the original and the compressed version side by side with a slider\n• Zoom in to check the details and play the compressed sample\n\nGENTLE ON YOUR DEVICE\n• Uses the hardware video encoder for fast, efficient compression\n• Runs at low priority, so your device stays responsive\n• Slows down automatically if your device gets warm\n\nPRIVATE BY DESIGN\n• Everything happens on your device. Your videos are never uploaded\n• The original is never modified: Compacto always creates a new file\n• Keeps orientation and creation date, and HDR when you use HEVC\n\nSAVE AND SHARE\n• Import from Photos, from Files or with drag and drop\n• Save to Photos, save to Files or share in one tap\n\nOne purchase for iPhone, iPad, Mac and Apple Vision Pro. No subscriptions, no ads and no watermarks.\n\nAvailable in English, Spanish, French, German, Italian, Portuguese, Japanese, Korean, Chinese and Russian.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "es-MX": {
+      "name": "Compacto: Comprimir Videos",
+      "subtitle": "Reduce el peso de tus videos",
+      "keywords": "compresor,reducir,tamaño,peso,achicar,mp4,hevc,h264,espacio,almacenamiento,archivo,4k,1080p,mb",
+      "promotionalText": "Reduce videos pesados en segundos. Elige un nivel de compresión, mira el tamaño estimado y compara la calidad antes de empezar. Privado y ligero para tu dispositivo.",
+      "whatsNew": "Primera versión de Compacto.",
+      "description": "Compacto reduce el peso de tus videos en segundos para que sea fácil compartirlos, enviarlos y guardarlos, y te muestra cómo quedarán antes de empezar.\n\nELIGE CUÁNTO COMPRIMIR\n• Cuatro niveles: Ligera, Equilibrado, Alta y Máxima\n• Cada nivel muestra al instante el tamaño estimado del archivo\n• Opciones avanzadas: resolución (de 4K a 480p), fotogramas por segundo, formato (HEVC o H.264) y audio\n\nMIRA EL RESULTADO ANTES DE COMPRIMIR\n• Estimación en vivo del tamaño final y del espacio que ahorrarás\n• Vista previa de calidad: Compacto codifica una muestra real de tu video para que compares el original y el comprimido lado a lado con un deslizador\n• Acerca la imagen para revisar los detalles y reproduce la muestra comprimida\n\nLIGERO PARA TU DISPOSITIVO\n• Usa el codificador de video por hardware para comprimir rápido y de forma eficiente\n• Trabaja con prioridad baja para que tu dispositivo siga respondiendo\n• Se ralentiza automáticamente si tu dispositivo se calienta\n\nPRIVADO POR DISEÑO\n• Todo ocurre en tu dispositivo. Tus videos nunca se suben\n• El original nunca se modifica: Compacto siempre crea un archivo nuevo\n• Conserva la orientación y la fecha de creación, y el HDR si usas HEVC\n\nGUARDA Y COMPARTE\n• Importa desde Fotos, desde Archivos o arrastrando y soltando\n• Guarda en Fotos, en Archivos o comparte con un toque\n\nUna sola compra para iPhone, iPad, Mac y Apple Vision Pro. Sin suscripciones, sin anuncios y sin marcas de agua.\n\nDisponible en español, inglés, francés, alemán, italiano, portugués, japonés, coreano, chino y ruso.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "es-ES": {
+      "name": "Compacto: Comprimir Vídeos",
+      "subtitle": "Reduce el peso de tus vídeos",
+      "keywords": "compresor,reducir,tamaño,peso,mp4,hevc,h264,espacio,almacenamiento,archivo,4k,1080p,mb,ligero,correo",
+      "promotionalText": "Reduce vídeos pesados en segundos. Elige un nivel de compresión, consulta el tamaño estimado y compara la calidad antes de empezar. Privado y ligero para tu dispositivo.",
+      "whatsNew": "Primera versión de Compacto.",
+      "description": "Compacto reduce el peso de tus vídeos en segundos para que sea fácil compartirlos, enviarlos y guardarlos, y te enseña cómo quedarán antes de empezar.\n\nELIGE CUÁNTO COMPRIMIR\n• Cuatro niveles: Ligera, Equilibrado, Alta y Máxima\n• Cada nivel muestra al instante el tamaño estimado del archivo\n• Opciones avanzadas: resolución (de 4K a 480p), fotogramas por segundo, formato (HEVC o H.264) y audio\n\nMIRA EL RESULTADO ANTES DE COMPRIMIR\n• Estimación en directo del tamaño final y del espacio que ahorrarás\n• Vista previa de calidad: Compacto codifica una muestra real de tu vídeo para que compares el original y el comprimido lado a lado con un deslizador\n• Amplía la imagen para revisar los detalles y reproduce la muestra comprimida\n\nLIGERO PARA TU DISPOSITIVO\n• Usa el codificador de vídeo por hardware para comprimir rápido y de forma eficiente\n• Trabaja con prioridad baja para que tu dispositivo siga respondiendo\n• Se ralentiza automáticamente si tu dispositivo se calienta\n\nPRIVADO POR DISEÑO\n• Todo ocurre en tu dispositivo. Tus vídeos nunca se suben\n• El original nunca se modifica: Compacto siempre crea un archivo nuevo\n• Conserva la orientación y la fecha de creación, y el HDR si usas HEVC\n\nGUARDA Y COMPARTE\n• Importa desde Fotos, desde Archivos o arrastrando y soltando\n• Guarda en Fotos, en Archivos o comparte con un toque\n\nUna sola compra para iPhone, iPad, Mac y Apple Vision Pro. Sin suscripciones, sin anuncios y sin marcas de agua.\n\nDisponible en español, inglés, francés, alemán, italiano, portugués, japonés, coreano, chino y ruso.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "fr-FR": {
+      "name": "Compacto : Compresser Vidéo",
+      "subtitle": "Réduisez la taille des vidéos",
+      "keywords": "compression,compresseur,réduire,taille,poids,mp4,hevc,h264,stockage,espace,fichier,4k,1080p,mo,léger",
+      "promotionalText": "Réduisez vos grosses vidéos en quelques secondes. Choisissez un niveau, voyez la taille estimée et comparez la qualité avant de commencer. Privé et léger pour l'appareil.",
+      "whatsNew": "Première version de Compacto.",
+      "description": "Compacto réduit la taille de vos vidéos en quelques secondes pour les partager, les envoyer et les stocker facilement, et vous montre le résultat avant de commencer.\n\nCHOISISSEZ LE NIVEAU DE COMPRESSION\n• Quatre niveaux : Légère, Équilibré, Forte et Maximale\n• Chaque niveau affiche immédiatement la taille estimée du fichier\n• Options avancées : résolution (de 4K à 480p), images par seconde, format (HEVC ou H.264) et audio\n\nVOYEZ LE RÉSULTAT AVANT DE COMPRESSER\n• Estimation en direct de la taille finale et de l'espace gagné\n• Aperçu de la qualité : Compacto encode un véritable extrait de votre vidéo pour comparer l'original et la version compressée côte à côte avec un curseur\n• Zoomez pour vérifier les détails et lisez l'extrait compressé\n\nLÉGER POUR VOTRE APPAREIL\n• Utilise l'encodeur vidéo matériel pour une compression rapide et efficace\n• Fonctionne en basse priorité pour que votre appareil reste réactif\n• Ralentit automatiquement si votre appareil chauffe\n\nCONFIDENTIEL PAR CONCEPTION\n• Tout se passe sur votre appareil. Vos vidéos ne sont jamais envoyées\n• L'original n'est jamais modifié : Compacto crée toujours un nouveau fichier\n• Conserve l'orientation et la date de création, ainsi que le HDR avec HEVC\n\nENREGISTREZ ET PARTAGEZ\n• Importez depuis Photos, depuis Fichiers ou par glisser-déposer\n• Enregistrez dans Photos, dans Fichiers ou partagez en un geste\n\nUn seul achat pour iPhone, iPad, Mac et Apple Vision Pro. Sans abonnement, sans publicité et sans filigrane.\n\nDisponible en français, anglais, espagnol, allemand, italien, portugais, japonais, coréen, chinois et russe.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "de-DE": {
+      "name": "Compacto: Video komprimieren",
+      "subtitle": "Kleinere Videos, gute Qualität",
+      "keywords": "komprimieren,kompressor,verkleinern,größe,reduzieren,mp4,hevc,h264,speicher,platz,datei,4k,1080p,mb",
+      "promotionalText": "Verkleinere große Videos in Sekunden. Wähle eine Stufe, sieh dir die voraussichtliche Größe an und vergleiche die Qualität, bevor du startest. Privat und geräteschonend.",
+      "whatsNew": "Erste Version von Compacto.",
+      "description": "Compacto verkleinert deine Videos in Sekunden, damit du sie leicht teilen, senden und speichern kannst – und zeigt dir vorher, wie sie aussehen werden.\n\nWÄHLE, WIE STARK KOMPRIMIERT WIRD\n• Vier Stufen: Leicht, Ausgewogen, Stark und Maximal\n• Jede Stufe zeigt sofort die voraussichtliche Dateigröße\n• Erweiterte Optionen: Auflösung (4K bis 480p), Bildrate, Format (HEVC oder H.264) und Audio\n\nSIEH DAS ERGEBNIS VOR DEM KOMPRIMIEREN\n• Live-Schätzung der endgültigen Größe und des gesparten Speichers\n• Qualitätsvorschau: Compacto kodiert einen echten Ausschnitt deines Videos, damit du Original und komprimierte Version mit einem Schieberegler nebeneinander vergleichen kannst\n• Zoome hinein, um Details zu prüfen, und spiele den komprimierten Ausschnitt ab\n\nSCHONT DEIN GERÄT\n• Nutzt den Hardware-Video-Encoder für schnelle, effiziente Komprimierung\n• Läuft mit niedriger Priorität, damit dein Gerät reaktionsschnell bleibt\n• Wird automatisch langsamer, wenn dein Gerät warm wird\n\nPRIVAT VON GRUND AUF\n• Alles passiert auf deinem Gerät. Deine Videos werden nie hochgeladen\n• Das Original wird nie verändert: Compacto erstellt immer eine neue Datei\n• Behält Ausrichtung und Aufnahmedatum bei – und HDR bei HEVC\n\nSICHERN UND TEILEN\n• Import aus Fotos, aus Dateien oder per Drag-and-drop\n• In Fotos oder Dateien sichern oder mit einem Tippen teilen\n\nEin Kauf für iPhone, iPad, Mac und Apple Vision Pro. Ohne Abo, ohne Werbung und ohne Wasserzeichen.\n\nVerfügbar auf Deutsch, Englisch, Spanisch, Französisch, Italienisch, Portugiesisch, Japanisch, Koreanisch, Chinesisch und Russisch.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "it": {
+      "name": "Compacto: Comprimi Video",
+      "subtitle": "Riduci il peso dei tuoi video",
+      "keywords": "comprimere,compressore,ridurre,dimensione,peso,mp4,hevc,h264,spazio,archiviazione,file,4k,1080p,mb",
+      "promotionalText": "Riduci i video pesanti in pochi secondi. Scegli un livello di compressione, guarda la dimensione stimata e confronta la qualità prima di iniziare. Privato e leggero.",
+      "whatsNew": "Prima versione di Compacto.",
+      "description": "Compacto riduce il peso dei tuoi video in pochi secondi, così puoi condividerli, inviarli e archiviarli facilmente, e ti mostra come saranno prima di iniziare.\n\nSCEGLI QUANTO COMPRIMERE\n• Quattro livelli: Leggera, Bilanciato, Alta e Massima\n• Ogni livello mostra subito la dimensione stimata del file\n• Opzioni avanzate: risoluzione (da 4K a 480p), fotogrammi al secondo, formato (HEVC o H.264) e audio\n\nGUARDA IL RISULTATO PRIMA DI COMPRIMERE\n• Stima in tempo reale della dimensione finale e dello spazio risparmiato\n• Anteprima della qualità: Compacto codifica un campione reale del tuo video per confrontare originale e versione compressa fianco a fianco con un cursore\n• Ingrandisci per controllare i dettagli e riproduci il campione compresso\n\nLEGGERO PER IL TUO DISPOSITIVO\n• Usa il codificatore video hardware per una compressione rapida ed efficiente\n• Funziona a bassa priorità, così il dispositivo resta reattivo\n• Rallenta automaticamente se il dispositivo si scalda\n\nPRIVATO PER SCELTA\n• Tutto avviene sul tuo dispositivo. I tuoi video non vengono mai caricati\n• L'originale non viene mai modificato: Compacto crea sempre un nuovo file\n• Mantiene orientamento e data di creazione, e l'HDR con HEVC\n\nSALVA E CONDIVIDI\n• Importa da Foto, da File o trascinando\n• Salva in Foto, in File o condividi con un tocco\n\nUn unico acquisto per iPhone, iPad, Mac e Apple Vision Pro. Senza abbonamenti, senza pubblicità e senza filigrane.\n\nDisponibile in italiano, inglese, spagnolo, francese, tedesco, portoghese, giapponese, coreano, cinese e russo.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "pt-BR": {
+      "name": "Compacto: Comprimir Vídeo",
+      "subtitle": "Reduza o tamanho dos vídeos",
+      "keywords": "compressor,compactar,reduzir,tamanho,diminuir,mp4,hevc,h264,espaço,armazenamento,arquivo,4k,1080p,mb",
+      "promotionalText": "Reduza vídeos grandes em segundos. Escolha um nível de compressão, veja o tamanho estimado e compare a qualidade antes de começar. Privado e leve para o seu dispositivo.",
+      "whatsNew": "Primeira versão do Compacto.",
+      "description": "O Compacto reduz o tamanho dos seus vídeos em segundos para facilitar o compartilhamento, o envio e o armazenamento, e mostra como eles vão ficar antes de começar.\n\nESCOLHA QUANTO COMPRIMIR\n• Quatro níveis: Leve, Equilibrado, Alta e Máxima\n• Cada nível mostra na hora o tamanho estimado do arquivo\n• Opções avançadas: resolução (de 4K a 480p), taxa de quadros, formato (HEVC ou H.264) e áudio\n\nVEJA O RESULTADO ANTES DE COMPRIMIR\n• Estimativa ao vivo do tamanho final e do espaço que você vai economizar\n• Prévia de qualidade: o Compacto codifica uma amostra real do seu vídeo para você comparar o original e o comprimido lado a lado com um controle deslizante\n• Amplie para conferir os detalhes e reproduza a amostra comprimida\n\nLEVE PARA O SEU DISPOSITIVO\n• Usa o codificador de vídeo por hardware para uma compressão rápida e eficiente\n• Funciona com baixa prioridade para o dispositivo continuar respondendo\n• Desacelera automaticamente se o dispositivo esquentar\n\nPRIVADO POR PADRÃO\n• Tudo acontece no seu dispositivo. Seus vídeos nunca são enviados\n• O original nunca é modificado: o Compacto sempre cria um novo arquivo\n• Mantém a orientação e a data de criação, e o HDR com HEVC\n\nSALVE E COMPARTILHE\n• Importe de Fotos, de Arquivos ou arrastando e soltando\n• Salve em Fotos, em Arquivos ou compartilhe com um toque\n\nUma única compra para iPhone, iPad, Mac e Apple Vision Pro. Sem assinaturas, sem anúncios e sem marcas d'água.\n\nDisponível em português, inglês, espanhol, francês, alemão, italiano, japonês, coreano, chinês e russo.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "ja": {
+      "name": "Compacto: 動画圧縮",
+      "subtitle": "画質を保って動画を軽く",
+      "keywords": "圧縮,動画,ビデオ,容量,サイズ,縮小,軽量化,変換,mp4,hevc,h264,4k,1080p,ストレージ,共有",
+      "promotionalText": "大きな動画を数秒で小さく。圧縮レベルを選び、開始前に予想サイズを確認して画質を比較できます。プライバシーを守り、デバイスにもやさしい設計です。",
+      "whatsNew": "Compactoの最初のバージョンです。",
+      "description": "Compactoは動画を数秒で小さくし、共有や送信、保存を簡単にします。しかも開始前に仕上がりを確認できます。\n\n圧縮の強さを選べる\n• 4つのレベル：軽め、バランス、強め、最大\n• 各レベルの予想ファイルサイズをすぐに表示\n• 詳細オプション：解像度（4K〜480p）、フレームレート、フォーマット（HEVCまたはH.264）、オーディオ\n\n圧縮する前に結果を確認\n• 最終サイズと節約できる容量をリアルタイムで予測\n• 画質プレビュー：動画の実際のサンプルをエンコードし、スライダーで元の動画と圧縮後を並べて比較\n• 拡大して細部を確認したり、圧縮サンプルを再生したりできます\n\nデバイスにやさしい\n• ハードウェアビデオエンコーダで高速かつ効率的に圧縮\n• 低い優先度で動作するため、デバイスの操作は快適なまま\n• デバイスが熱くなると自動的に速度を落とします\n\nプライバシーを最優先\n• すべての処理はデバイス上で完結し、動画がアップロードされることはありません\n• 元の動画は変更されず、常に新しいファイルを作成します\n• 向きと作成日を保持し、HEVCではHDRも保持します\n\n保存と共有\n• 写真、ファイル、ドラッグ＆ドロップから読み込み\n• 写真やファイルに保存、またはワンタップで共有\n\n1回の購入でiPhone、iPad、Mac、Apple Vision Proで使えます。サブスクリプション、広告、透かしは一切ありません。\n\n日本語、英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、韓国語、中国語、ロシア語に対応。",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "ko": {
+      "name": "Compacto: 동영상 압축",
+      "subtitle": "화질은 그대로, 용량은 가볍게",
+      "keywords": "압축,동영상,비디오,용량,크기,줄이기,변환,mp4,hevc,h264,4k,1080p,저장공간,공유,파일",
+      "promotionalText": "큰 동영상을 몇 초 만에 줄이세요. 압축 수준을 고르고 시작하기 전에 예상 크기와 화질을 비교할 수 있습니다. 개인정보를 지키며 기기에 부담을 주지 않습니다.",
+      "whatsNew": "Compacto의 첫 번째 버전입니다.",
+      "description": "Compacto는 동영상을 몇 초 만에 줄여 공유, 전송, 보관을 쉽게 해 주며, 시작하기 전에 결과를 미리 보여 줍니다.\n\n압축 정도를 선택하세요\n• 4가지 수준: 가볍게, 균형, 강하게, 최대\n• 각 수준의 예상 파일 크기를 바로 표시\n• 고급 옵션: 해상도(4K~480p), 프레임률, 포맷(HEVC 또는 H.264), 오디오\n\n압축 전에 결과 확인\n• 최종 크기와 절약되는 공간을 실시간으로 예측\n• 화질 미리보기: 동영상의 실제 샘플을 인코딩해 슬라이더로 원본과 압축본을 나란히 비교\n• 확대해서 세부 사항을 확인하고 압축 샘플을 재생할 수 있습니다\n\n기기에 부담 없이\n• 하드웨어 비디오 인코더로 빠르고 효율적으로 압축\n• 낮은 우선순위로 실행되어 기기가 계속 빠르게 반응\n• 기기가 뜨거워지면 자동으로 속도를 줄입니다\n\n설계부터 개인정보 보호\n• 모든 작업이 기기에서 이루어지며 동영상은 절대 업로드되지 않습니다\n• 원본은 수정되지 않으며 항상 새 파일을 만듭니다\n• 방향과 생성 날짜를 유지하고, HEVC에서는 HDR도 유지합니다\n\n저장 및 공유\n• 사진, 파일 또는 드래그 앤 드롭으로 가져오기\n• 사진이나 파일에 저장하거나 탭 한 번으로 공유\n\n한 번 구입으로 iPhone, iPad, Mac, Apple Vision Pro에서 사용하세요. 구독, 광고, 워터마크가 없습니다.\n\n한국어, 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 일본어, 중국어, 러시아어를 지원합니다.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "zh-Hans": {
+      "name": "Compacto：视频压缩",
+      "subtitle": "保持画质，缩小视频体积",
+      "keywords": "压缩,视频,缩小,体积,大小,文件,转换,mp4,hevc,h264,4k,1080p,存储空间,分享,省空间",
+      "promotionalText": "几秒钟即可缩小大视频。选择压缩级别，开始前即可查看预计大小并对比画质。保护隐私，不拖慢设备。",
+      "whatsNew": "Compacto 首个版本。",
+      "description": "Compacto 能在几秒钟内缩小视频，方便分享、发送和存储，而且在开始之前就能让你看到效果。\n\n自由选择压缩程度\n• 四个级别：轻度、均衡、高度和最大\n• 每个级别都会立即显示预计文件大小\n• 高级选项：分辨率（4K 至 480p）、帧率、格式（HEVC 或 H.264）和音频\n\n压缩前先看效果\n• 实时预估最终大小和可节省的空间\n• 画质预览：Compacto 会对视频的真实片段进行编码，通过滑块并排对比原视频与压缩后的效果\n• 放大查看细节，并播放压缩样片\n\n不拖慢你的设备\n• 使用硬件视频编码器，压缩快速又高效\n• 以低优先级运行，设备始终流畅\n• 设备发热时会自动放慢速度\n\n隐私至上\n• 一切都在你的设备上完成，视频绝不会上传\n• 原视频永远不会被修改，Compacto 始终创建新文件\n• 保留方向和创建日期，使用 HEVC 时还会保留 HDR\n\n存储与分享\n• 可从“照片”“文件”导入，或直接拖放\n• 存储到“照片”或“文件”，或一键分享\n\n一次购买，即可在 iPhone、iPad、Mac 和 Apple Vision Pro 上使用。无订阅、无广告、无水印。\n\n支持中文、英语、西班牙语、法语、德语、意大利语、葡萄牙语、日语、韩语和俄语。",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    },
+    "ru": {
+      "name": "Compacto: Сжатие видео",
+      "subtitle": "Уменьшайте размер видео",
+      "keywords": "сжать,сжатие,видео,уменьшить,размер,вес,конвертер,mp4,hevc,h264,4k,1080p,память,место,файл",
+      "promotionalText": "Уменьшайте большие видео за секунды. Выберите уровень сжатия, узнайте примерный размер и сравните качество до начала. Конфиденциально и бережно к устройству.",
+      "whatsNew": "Первая версия Compacto.",
+      "description": "Compacto за секунды уменьшает размер видео, чтобы им было легко делиться, отправлять и хранить, — и заранее показывает, как оно будет выглядеть.\n\nВЫБЕРИТЕ СТЕПЕНЬ СЖАТИЯ\n• Четыре уровня: лёгкое, сбалансированное, сильное и максимальное\n• Для каждого уровня сразу показывается примерный размер файла\n• Дополнительные параметры: разрешение (от 4K до 480p), частота кадров, формат (HEVC или H.264) и звук\n\nОЦЕНИТЕ РЕЗУЛЬТАТ ДО СЖАТИЯ\n• Расчёт итогового размера и освобождаемого места в реальном времени\n• Превью качества: Compacto кодирует реальный фрагмент вашего видео, чтобы вы сравнили оригинал и сжатую версию рядом с помощью ползунка\n• Увеличивайте изображение, чтобы рассмотреть детали, и смотрите сжатый фрагмент\n\nБЕРЕЖНО К УСТРОЙСТВУ\n• Аппаратный видеокодировщик обеспечивает быстрое и эффективное сжатие\n• Работа с низким приоритетом, чтобы устройство оставалось отзывчивым\n• Автоматическое замедление при нагреве устройства\n\nКОНФИДЕНЦИАЛЬНОСТЬ\n• Всё происходит на вашем устройстве. Видео никуда не загружаются\n• Оригинал никогда не изменяется: Compacto всегда создаёт новый файл\n• Сохраняются ориентация и дата создания, а с HEVC — и HDR\n\nСОХРАНЯЙТЕ И ДЕЛИТЕСЬ\n• Импорт из Фото, из Файлов или перетаскиванием\n• Сохранение в Фото, в Файлы или отправка одним касанием\n\nОдна покупка для iPhone, iPad, Mac и Apple Vision Pro. Без подписок, рекламы и водяных знаков.\n\nДоступно на русском, английском, испанском, французском, немецком, итальянском, португальском, японском, корейском и китайском.",
+      "supportUrl": "https://faacil.com/support",
+      "marketingUrl": "https://faacil.com",
+      "privacyPolicyUrl": "https://faacil.com/privacy-policy"
+    }
+  }
+}
