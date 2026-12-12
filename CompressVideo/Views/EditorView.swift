@@ -66,12 +66,10 @@ struct EditorView: View {
                         .padding(.bottom, 8)
                         .frame(maxWidth: 640)
                         .frame(maxWidth: .infinity)
-                        .background(alignment: .bottom) {
-                            LinearGradient(
-                                colors: [Theme.windowFill.opacity(0), Theme.windowFill.opacity(0.92), Theme.windowFill],
-                                startPoint: .top, endPoint: .bottom
-                            )
-                            .ignoresSafeArea()
+                        .background(alignment: .top) {
+                            Theme.windowFill
+                                .overlay(alignment: .top) { Divider() }
+                                .ignoresSafeArea()
                         }
                 }
             }
@@ -215,7 +213,7 @@ private struct LevelTile: View {
                     Spacer()
                     Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
                         .font(.body)
-                        .foregroundStyle(isSelected ? AnyShapeStyle(Theme.gradient) : AnyShapeStyle(Color.secondary.opacity(0.5)))
+                        .foregroundStyle(isSelected ? AnyShapeStyle(Theme.accent) : AnyShapeStyle(Color.secondary.opacity(0.5)))
                 }
                 VStack(alignment: .leading, spacing: 2) {
                     Text(level.title)
@@ -231,7 +229,7 @@ private struct LevelTile: View {
                     Text(verbatim: "≈ " + Format.bytes(estimate))
                         .font(.footnote.weight(.semibold))
                         .monospacedDigit()
-                        .foregroundStyle(isSelected ? Theme.indigo : .secondary)
+                        .foregroundStyle(isSelected ? Theme.accent : .secondary)
                         .contentTransition(.numericText())
                 }
             }
@@ -239,12 +237,12 @@ private struct LevelTile: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(
                 RoundedRectangle(cornerRadius: 16, style: .continuous)
-                    .fill(isSelected ? Theme.indigo.opacity(0.09) : Theme.subtleFill.opacity(0.6))
+                    .fill(isSelected ? Theme.accent.opacity(0.10) : Theme.subtleFill.opacity(0.6))
             )
             .overlay(
                 RoundedRectangle(cornerRadius: 16, style: .continuous)
                     .strokeBorder(
-                        isSelected ? AnyShapeStyle(Theme.gradient) : AnyShapeStyle(Color.clear),
+                        isSelected ? AnyShapeStyle(Theme.accent) : AnyShapeStyle(Color.clear),
                         lineWidth: 2
                     )
             )
@@ -280,7 +278,7 @@ private struct EstimateCard: View {
                             .foregroundStyle(.white)
                             .padding(.horizontal, 10)
                             .padding(.vertical, 5)
-                            .background(Capsule().fill(Theme.mint))
+                            .background(Capsule().fill(Theme.successFill))
                     }
                 }
 
@@ -311,7 +309,7 @@ private struct EstimateCard: View {
                 if fraction <= 0.05 {
                     Label("This video is already well compressed. Try a stronger level or a lower resolution.", systemImage: "info.circle")
                         .font(.footnote)
-                        .foregroundStyle(.orange)
+                        .foregroundStyle(.secondary)
                 } else {
                     Label(
                         model.isEstimateRefined
@@ -347,7 +345,7 @@ private struct SizeBars: View {
         let ratio = original > 0 ? min(1, Double(estimate) / Double(original)) : 1
         VStack(spacing: 8) {
             bar(title: "Original", value: original, fraction: 1, style: AnyShapeStyle(Color.secondary.opacity(0.35)))
-            bar(title: "Compressed", value: estimate, fraction: max(ratio, 0.015), style: AnyShapeStyle(Theme.horizontalGradient))
+            bar(title: "Compressed", value: estimate, fraction: max(ratio, 0.015), style: AnyShapeStyle(Theme.accent))
         }
     }
 
@@ -456,8 +454,8 @@ private struct PreviewCard: View {
                             .font(.subheadline.weight(.semibold))
                             .padding(.horizontal, 14)
                             .padding(.vertical, 8)
-                            .background(Capsule().fill(Theme.indigo.opacity(0.12)))
-                            .foregroundStyle(Theme.indigo)
+                            .background(Capsule().fill(Theme.accent.opacity(0.12)))
+                            .foregroundStyle(Theme.accent)
                     }
                     .buttonStyle(.plain)
                     .disabled(model.preview == nil)
@@ -485,10 +483,10 @@ private struct PreviewCard: View {
         } label: {
             Image(systemName: zoomed ? "minus.magnifyingglass" : "plus.magnifyingglass")
                 .font(.subheadline.weight(.semibold))
-                .foregroundStyle(zoomed ? .white : Theme.indigo)
+                .foregroundStyle(zoomed ? .white : Theme.accent)
                 .frame(width: 32, height: 32)
                 .background(
-                    Circle().fill(zoomed ? AnyShapeStyle(Theme.gradient) : AnyShapeStyle(Theme.indigo.opacity(0.12)))
+                    Circle().fill(zoomed ? AnyShapeStyle(Theme.brand) : AnyShapeStyle(Theme.accent.opacity(0.12)))
                 )
         }
         .buttonStyle(.plain)
@@ -539,7 +537,7 @@ struct ComparisonSlider: View {
 
                 Image(systemName: "chevron.left.chevron.right")
                     .font(.caption.weight(.heavy))
-                    .foregroundStyle(Theme.indigo)
+                    .foregroundStyle(Theme.brand)
                     .frame(width: 38, height: 38)
                     .background(Circle().fill(.white).shadow(color: .black.opacity(0.25), radius: 6, y: 2))
                     .position(x: x, y: height / 2)
@@ -617,7 +615,7 @@ private struct AdvancedCard: View {
                     HStack {
                         SectionHeader("Advanced options", systemImage: "slider.horizontal.3")
                         if model.settings.hasAdvancedChanges {
-                            Circle().fill(Theme.violet).frame(width: 8, height: 8)
+                            Circle().fill(Theme.accent).frame(width: 8, height: 8)
                         }
                         Image(systemName: "chevron.down")
                             .font(.subheadline.weight(.semibold))
@@ -675,7 +673,7 @@ private struct AdvancedCard: View {
                                 }
                             }
                             .font(.subheadline.weight(.semibold))
-                            .foregroundStyle(Theme.indigo)
+                            .foregroundStyle(Theme.accent)
                             .buttonStyle(.plain)
                             .frame(maxWidth: .infinity, alignment: .leading)
                         }
@@ -727,7 +725,7 @@ private struct OptionRow<Control: View>: View {
             control()
                 .labelsHidden()
                 .pickerStyle(.menu)
-                .tint(Theme.indigo)
+                .tint(Theme.accent)
         }
     }
 }

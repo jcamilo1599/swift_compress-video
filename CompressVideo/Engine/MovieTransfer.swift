@@ -45,6 +45,9 @@ struct CompressedMovie: Transferable {
         FileRepresentation(exportedContentType: .mpeg4Movie) { movie in
             SentTransferredFile(movie.url)
         }
+        // Sin nombre sugerido, el exportador de archivos de SwiftUI en macOS lanza una excepción
+        // (-[NSFileWrapper setPreferredFilename:]) al guardar.
+        .suggestedFileName { $0.url.lastPathComponent }
     }
 }
 

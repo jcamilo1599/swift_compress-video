@@ -13,10 +13,9 @@ import CoreGraphics
 let root = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
 let size: CGFloat = 1024
 
-// Colores de marca (iguales a Theme en la app).
-let violet = CGColor(srgbRed: 0.475, green: 0.318, blue: 1.0, alpha: 1)
-let indigo = CGColor(srgbRed: 0.333, green: 0.360, blue: 0.996, alpha: 1)
-let cyan = CGColor(srgbRed: 0.133, green: 0.757, blue: 0.933, alpha: 1)
+// Color de marca (igual a Theme.brand en la app): mandarina sólido, sin degradados.
+let brand = CGColor(srgbRed: 0xEF / 255.0, green: 0x5B / 255.0, blue: 0x20 / 255.0, alpha: 1)
+let brandIconJSON = String(format: "srgb:%.5f,%.5f,%.5f,1.00000", 0xEF / 255.0, 0x5B / 255.0, 0x20 / 255.0)
 
 // MARK: - Geometría del glifo (en un lienzo de 1024)
 //
@@ -140,17 +139,14 @@ func makeContext() -> CGContext {
 }
 
 func drawBackground(_ ctx: CGContext) {
-    let gradient = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [violet, indigo, cyan] as CFArray, locations: [0, 0.5, 1])!
-    ctx.drawLinearGradient(gradient, start: CGPoint(x: 0, y: 0), end: CGPoint(x: size, y: size), options: [.drawsBeforeStartLocation, .drawsAfterEndLocation])
-    // Brillo suave arriba a la izquierda.
-    let glow = CGGradient(colorsSpace: CGColorSpace(name: CGColorSpace.sRGB), colors: [CGColor(gray: 1, alpha: 0.28), CGColor(gray: 1, alpha: 0)] as CFArray, locations: [0, 1])!
-    ctx.drawRadialGradient(glow, startCenter: CGPoint(x: size * 0.2, y: size * 0.1), startRadius: 0, endCenter: CGPoint(x: size * 0.2, y: size * 0.1), endRadius: size * 0.85, options: [])
+    ctx.setFillColor(brand)
+    ctx.fill(CGRect(x: 0, y: 0, width: size, height: size))
 }
 
 func drawGlyph(_ ctx: CGContext, glyph: Glyph = glyph, color: CGColor, shadow: Bool) {
     ctx.saveGState()
     if shadow {
-        ctx.setShadow(offset: CGSize(width: 0, height: 14), blur: 30, color: CGColor(srgbRed: 0.1, green: 0.05, blue: 0.4, alpha: 0.35))
+        ctx.setShadow(offset: CGSize(width: 0, height: 14), blur: 30, color: CGColor(srgbRed: 0.35, green: 0.1, blue: 0.0, alpha: 0.25))
     }
     ctx.beginTransparencyLayer(auxiliaryInfo: nil)
     ctx.setFillColor(color)
@@ -201,20 +197,7 @@ write(glyph.svg(), to: iconDir.appendingPathComponent("Assets/glyph.svg"))
 write("""
 {
   "fill" : {
-    "linear-gradient" : [
-      "srgb:0.47500,0.31800,1.00000,1.00000",
-      "srgb:0.13300,0.75700,0.93300,1.00000"
-    ],
-    "orientation" : {
-      "start" : {
-        "x" : 0.15,
-        "y" : 0
-      },
-      "stop" : {
-        "x" : 0.85,
-        "y" : 1
-      }
-    }
+    "solid" : "\(brandIconJSON)"
   },
   "groups" : [
     {

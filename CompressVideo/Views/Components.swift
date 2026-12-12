@@ -8,27 +8,23 @@
 import SwiftUI
 
 enum Theme {
-    static let violet = Color(red: 0.475, green: 0.318, blue: 1.0)   // #7951FF
+    /// Color de marca (mandarina) en tono sólido: rellenos con texto blanco encima,
+    /// como botones, insignias y el logotipo.
+    static let brand = Color(hex: 0xEF5B20)
+
     #if os(visionOS)
-    /// Sobre el vidrio de visionOS se usa un tono más claro para mantener el contraste.
-    static let indigo = Color(red: 0.70, green: 0.73, blue: 1.0)
+    /// Sobre el vidrio de visionOS se usan tonos más claros para mantener el contraste.
+    static let accent = Color(hex: 0xFF9C66)
+    static let success = Color(hex: 0x5FE0A2)
     #else
-    static let indigo = Color(red: 0.333, green: 0.360, blue: 0.996)  // #555CFE
+    /// Texto, iconos y selección: más oscuro en modo claro y más claro en modo oscuro.
+    static let accent = Color(light: 0xE0521A, dark: 0xFF8A50)
+    /// Ahorro de espacio y confirmaciones.
+    static let success = Color(light: 0x128A50, dark: 0x3DD68C)
     #endif
-    static let cyan = Color(red: 0.133, green: 0.757, blue: 0.933)   // #22C1EE
-    static let mint = Color(red: 0.16, green: 0.78, blue: 0.55)
 
-    static let gradient = LinearGradient(
-        colors: [violet, indigo, cyan],
-        startPoint: .topLeading,
-        endPoint: .bottomTrailing
-    )
-
-    static let horizontalGradient = LinearGradient(
-        colors: [violet, cyan],
-        startPoint: .leading,
-        endPoint: .trailing
-    )
+    /// Relleno verde para insignias con texto blanco.
+    static let successFill = Color(hex: 0x17965A)
 
     static var cardFill: Color {
         #if os(macOS)
@@ -53,6 +49,32 @@ enum Theme {
     static var subtleFill: Color { Color.primary.opacity(0.06) }
 }
 
+extension Color {
+    /// Color sRGB a partir de un valor hexadecimal 0xRRGGBB.
+    init(hex: UInt32) {
+        self.init(
+            .sRGB,
+            red: Double((hex >> 16) & 0xFF) / 255,
+            green: Double((hex >> 8) & 0xFF) / 255,
+            blue: Double(hex & 0xFF) / 255
+        )
+    }
+
+    /// Color que cambia entre el modo claro y el oscuro.
+    init(light: UInt32, dark: UInt32) {
+        #if os(macOS)
+        self.init(nsColor: NSColor(name: nil) { appearance in
+            let isDark = appearance.bestMatch(from: [.aqua, .darkAqua]) == .darkAqua
+            return NSColor(Color(hex: isDark ? dark : light))
+        })
+        #else
+        self.init(uiColor: UIColor { traits in
+            UIColor(Color(hex: traits.userInterfaceStyle == .dark ? dark : light))
+        })
+        #endif
+    }
+}
+
 // MARK: - Fondo
 
 struct AppBackground: View {
@@ -60,22 +82,7 @@ struct AppBackground: View {
         #if os(visionOS)
         Color.clear
         #else
-        ZStack {
-            Theme.windowFill
-            GeometryReader { proxy in
-                Circle()
-                    .fill(Theme.violet.opacity(0.16))
-                    .frame(width: proxy.size.width * 0.9)
-                    .blur(radius: 90)
-                    .offset(x: -proxy.size.width * 0.35, y: -proxy.size.width * 0.45)
-                Circle()
-                    .fill(Theme.cyan.opacity(0.13))
-                    .frame(width: proxy.size.width * 0.8)
-                    .blur(radius: 90)
-                    .offset(x: proxy.size.width * 0.5, y: -proxy.size.width * 0.3)
-            }
-        }
-        .ignoresSafeArea()
+        Theme.windowFill.ignoresSafeArea()
         #endif
     }
 }
@@ -129,7 +136,7 @@ struct SectionHeader: View {
         HStack(spacing: 8) {
             Image(systemName: systemImage)
                 .font(.subheadline.weight(.semibold))
-                .foregroundStyle(Theme.gradient)
+                .foregroundStyle(Theme.accent)
             Text(title)
                 .font(.headline)
             Spacer(minLength: 0)
@@ -154,10 +161,9 @@ struct PrimaryButtonStyle: ButtonStyle {
             .padding(.horizontal, 20)
             .background(
                 Capsule(style: .continuous)
-                    .fill(Theme.horizontalGradient)
-                    .opacity(isEnabled ? 1 : 0.45)
+                    .fill(Theme.brand)
+                    .opacity(isEnabled ? (configuration.isPressed ? 0.85 : 1) : 0.45)
             )
-            .shadow(color: Theme.violet.opacity(isEnabled ? 0.35 : 0), radius: 14, y: 8)
             .scaleEffect(configuration.isPressed ? 0.97 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
             .contentShape(Capsule())
@@ -166,9 +172,12 @@ struct PrimaryButtonStyle: ButtonStyle {
 
 struct SecondaryButtonStyle: ButtonStyle {
     #if os(visionOS)
-    private let secondaryFillOpacity = 0.2
+    /// Sobre el vidrio, texto blanco y un relleno de marca más denso para mantener el contraste.
+    private let foreground = Color.white
+    private let fill = Theme.brand.opacity(0.38)
     #else
-    private let secondaryFillOpacity = 0.12
+    private let foreground = Theme.accent
+    private let fill = Theme.accent.opacity(0.12)
     #endif
 
     func makeBody(configuration: Configuration) -> some View {
@@ -176,11 +185,11 @@ struct SecondaryButtonStyle: ButtonStyle {
             .font(.headline)
             .lineLimit(1)
             .minimumScaleFactor(0.75)
-            .foregroundStyle(Theme.indigo)
+            .foregroundStyle(foreground)
             .frame(maxWidth: .infinity)
             .padding(.vertical, 15)
             .padding(.horizontal, 18)
-            .background(Capsule(style: .continuous).fill(Theme.indigo.opacity(secondaryFillOpacity)))
+            .background(Capsule(style: .continuous).fill(fill))
             .scaleEffect(configuration.isPressed ? 0.97 : 1)
             .animation(.spring(response: 0.25, dampingFraction: 0.7), value: configuration.isPressed)
             .contentShape(Capsule())
@@ -204,23 +213,15 @@ struct LogoView: View {
     var body: some View {
         ZStack {
             RoundedRectangle(cornerRadius: size * 0.235, style: .continuous)
-                .fill(Theme.gradient)
-            RoundedRectangle(cornerRadius: size * 0.235, style: .continuous)
-                .fill(
-                    RadialGradient(
-                        colors: [.white.opacity(0.3), .clear],
-                        center: .topLeading, startRadius: 0, endRadius: size
-                    )
-                )
+                .fill(Theme.brand)
             ZStack {
                 LogoScreen().fill(.white, style: FillStyle(eoFill: true))
                 LogoArrows().stroke(.white, style: StrokeStyle(lineWidth: size * 0.047, lineCap: .round, lineJoin: .round))
             }
             .frame(width: size, height: size)
-            .shadow(color: .black.opacity(0.15), radius: size * 0.03, y: size * 0.015)
         }
         .frame(width: size, height: size)
-        .shadow(color: Theme.violet.opacity(0.35), radius: size * 0.16, y: size * 0.08)
+        .shadow(color: .black.opacity(0.12), radius: size * 0.08, y: size * 0.04)
         .accessibilityHidden(true)
     }
 }
@@ -314,7 +315,7 @@ struct InfoChip: View {
         .padding(.vertical, 5)
         .foregroundStyle(highlighted ? AnyShapeStyle(.white) : AnyShapeStyle(.secondary))
         .background(
-            Capsule().fill(highlighted ? AnyShapeStyle(Theme.horizontalGradient) : AnyShapeStyle(Theme.subtleFill))
+            Capsule().fill(highlighted ? AnyShapeStyle(Theme.brand) : AnyShapeStyle(Theme.subtleFill))
         )
     }
 }
@@ -329,7 +330,7 @@ struct LevelMeter: View {
             ForEach(0..<4, id: \.self) { index in
                 Capsule()
                     .fill(index <= level.index
-                          ? AnyShapeStyle(active ? AnyShapeStyle(Theme.gradient) : AnyShapeStyle(Color.secondary))
+                          ? AnyShapeStyle(active ? AnyShapeStyle(Theme.accent) : AnyShapeStyle(Color.secondary))
                           : AnyShapeStyle(Theme.subtleFill))
                     .frame(width: 5, height: 7 + CGFloat(index) * 4)
             }

@@ -3,7 +3,7 @@
     {
       "color" : {
         "color-space" : "srgb",
-        "components" : { "alpha" : "1.000", "blue" : "0.996", "green" : "0.360", "red" : "0.333" }
+        "components" : { "alpha" : "1.000", "blue" : "0.102", "green" : "0.322", "red" : "0.878" }
       },
       "idiom" : "universal"
     },
@@ -11,7 +11,7 @@
       "appearances" : [ { "appearance" : "luminosity", "value" : "dark" } ],
       "color" : {
         "color-space" : "srgb",
-        "components" : { "alpha" : "1.000", "blue" : "1.000", "green" : "0.560", "red" : "0.540" }
+        "components" : { "alpha" : "1.000", "blue" : "0.314", "green" : "0.541", "red" : "1.000" }
       },
       "idiom" : "universal"
     }

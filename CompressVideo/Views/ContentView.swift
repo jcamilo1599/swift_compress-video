@@ -53,7 +53,7 @@ struct ContentView: View {
                 }
             }
         }
-        .tint(Theme.indigo)
+        .tint(Theme.accent)
         .fileImporter(
             isPresented: $model.showFileImporter,
             allowedContentTypes: [.movie, .video, .mpeg4Movie, .quickTimeMovie]

@@ -26,13 +26,7 @@ struct CompressingView: View {
                     .stroke(Theme.subtleFill, lineWidth: 16)
                 Circle()
                     .trim(from: 0, to: max(0.005, model.progress))
-                    .stroke(
-                        AngularGradient(
-                            colors: [Theme.violet, Theme.indigo, Theme.cyan, Theme.violet],
-                            center: .center
-                        ),
-                        style: StrokeStyle(lineWidth: 16, lineCap: .round)
-                    )
+                    .stroke(Theme.accent, style: StrokeStyle(lineWidth: 16, lineCap: .round))
                     .rotationEffect(.degrees(-90))
                     .animation(.linear(duration: 0.25), value: model.progress)
                 VStack(spacing: 4) {
@@ -158,9 +152,8 @@ struct ResultView: View {
         VStack(spacing: 12) {
             ZStack {
                 Circle()
-                    .fill(Theme.gradient)
+                    .fill(Theme.successFill)
                     .frame(width: 84, height: 84)
-                    .shadow(color: Theme.violet.opacity(0.4), radius: 16, y: 8)
                 Image(systemName: "checkmark")
                     .font(.system(size: 36, weight: .bold))
                     .foregroundStyle(.white)
@@ -173,11 +166,11 @@ struct ResultView: View {
             if result.isSmaller {
                 Text("You saved \(Format.bytes(result.savedBytes)) (\(Format.percent(result.savedFraction)))")
                     .font(.headline)
-                    .foregroundStyle(Theme.mint)
+                    .foregroundStyle(Theme.success)
             } else {
                 Text("The compressed file isn't smaller than the original. Try a stronger level.")
                     .font(.subheadline)
-                    .foregroundStyle(.orange)
+                    .foregroundStyle(.secondary)
                     .multilineTextAlignment(.center)
             }
         }
@@ -189,7 +182,7 @@ struct ResultView: View {
             sizeColumn(title: "Before", value: result.originalSize, highlight: false)
             Image(systemName: "arrow.right")
                 .font(.title3.weight(.bold))
-                .foregroundStyle(Theme.gradient)
+                .foregroundStyle(Theme.accent)
                 .frame(width: 44)
             sizeColumn(title: "After", value: result.compressedSize, highlight: true)
         }
@@ -205,7 +198,7 @@ struct ResultView: View {
             Text(verbatim: Format.bytes(value))
                 .font(.system(.title2, design: .rounded).weight(.bold))
                 .monospacedDigit()
-                .foregroundStyle(highlight ? AnyShapeStyle(Theme.gradient) : AnyShapeStyle(.primary))
+                .foregroundStyle(highlight ? AnyShapeStyle(Theme.accent) : AnyShapeStyle(.primary))
                 .lineLimit(1)
                 .minimumScaleFactor(0.7)
         }
@@ -281,7 +274,7 @@ struct ResultView: View {
                 }
             }
             .font(.subheadline.weight(.semibold))
-            .foregroundStyle(Theme.indigo)
+            .foregroundStyle(Theme.accent)
             .buttonStyle(.plain)
             .padding(.top, 6)
         }
@@ -390,7 +383,7 @@ struct AboutView: View {
     private func aboutRow(_ systemImage: String, _ text: LocalizedStringKey) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: systemImage)
-                .foregroundStyle(Theme.gradient)
+                .foregroundStyle(Theme.accent)
                 .frame(width: 22)
             Text(text)
                 .font(.subheadline)
@@ -401,7 +394,7 @@ struct AboutView: View {
     private func linkRow(_ title: LocalizedStringKey, systemImage: String) -> some View {
         HStack(spacing: 12) {
             Image(systemName: systemImage)
-                .foregroundStyle(Theme.indigo)
+                .foregroundStyle(Theme.accent)
                 .frame(width: 24)
             Text(title).foregroundStyle(.primary)
             Spacer()

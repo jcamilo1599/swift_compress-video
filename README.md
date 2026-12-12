@@ -7,6 +7,7 @@ App para comprimir videos en **iPhone, iPad, Mac y Apple Vision Pro** (un solo t
 - **Sin afectar al rendimiento**: AVAssetReader + AVAssetWriter con codificador por hardware (VideoToolbox, `MaximizePowerEfficiency`), colas de prioridad `utility`, procesamiento fotograma a fotograma y freno automático si el dispositivo se calienta.
 - **Privado**: todo ocurre en el dispositivo. El original nunca se modifica; se conservan orientación, fecha de creación y HDR (con HEVC).
 - **10 idiomas**: inglés, español, francés, alemán, italiano, portugués (Brasil), japonés, coreano, chino simplificado y ruso.
+- **Android**: la versión para Android (Kotlin + Jetpack Compose + Media3) está en [`kotlin_compress-video`](../kotlin_compress-video), con el mismo diseño, niveles e idiomas.
 
 ![Compacto en iPhone](metadata/screenshots/iphone_es_1.jpg)
 

@@ -85,7 +85,7 @@ struct WelcomeView: View {
         VStack(spacing: 8) {
             Image(systemName: "square.and.arrow.down.on.square")
                 .font(.title2)
-                .foregroundStyle(Theme.gradient)
+                .foregroundStyle(Theme.accent)
             Text("Or drop a video here")
                 .font(.subheadline.weight(.medium))
                 .foregroundStyle(.secondary)
@@ -95,7 +95,7 @@ struct WelcomeView: View {
         .background(
             RoundedRectangle(cornerRadius: 20, style: .continuous)
                 .strokeBorder(
-                    isDropTargeted ? AnyShapeStyle(Theme.gradient) : AnyShapeStyle(Color.secondary.opacity(0.35)),
+                    isDropTargeted ? AnyShapeStyle(Theme.accent) : AnyShapeStyle(Color.secondary.opacity(0.35)),
                     style: StrokeStyle(lineWidth: 1.5, dash: [7, 6])
                 )
         )
@@ -144,9 +144,9 @@ private struct FeatureTile: View {
         HStack(alignment: .top, spacing: 12) {
             Image(systemName: systemImage)
                 .font(.headline)
-                .foregroundStyle(.white)
+                .foregroundStyle(Theme.accent)
                 .frame(width: 36, height: 36)
-                .background(RoundedRectangle(cornerRadius: 11, style: .continuous).fill(Theme.gradient))
+                .background(RoundedRectangle(cornerRadius: 11, style: .continuous).fill(Theme.accent.opacity(0.13)))
             VStack(alignment: .leading, spacing: 3) {
                 Text(title).font(.subheadline.weight(.semibold))
                 Text(detail)
